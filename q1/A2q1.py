@@ -1,10 +1,8 @@
-"""
-FIT3155 Assignment 2 - Question 1
-Constructing the Longest Common Prefix (LCP) array using a suffix tree.
+# FIT3155 Assignment 2 - Q1
+# Constructing the Longest Common Prefix (LCP) array using suffix tree.
+# Name: Farrell Jeremy Hendrawan
+# Student ID: 33497591
 
-Name: Farrell Jeremy Hendrawan
-Student ID: 33497591
-"""
 
 import sys
 
